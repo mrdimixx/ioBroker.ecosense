@@ -197,6 +197,8 @@ describe('Adapter state mapping', () => {
         assert.strictEqual(states[`${id}.alertLevel`], 0);
         assert.strictEqual(states[`${id}.firmware`], '1.09.A');
         assert.strictEqual(states[`${id}.online`], true);
+        assert.strictEqual(states[`${id}.unreachable`], false);
+        assert.strictEqual(objects[`${id}.unreachable`].common.role, 'indicator.maintenance.unreach');
         assert.ok(Math.abs(states[`${id}.lastMeasurement`] - (Date.now() - 5 * 60000)) < 2000);
         assert.strictEqual(states[`${id}.raw.radon_dou`], 24);
     });
@@ -216,5 +218,6 @@ describe('Adapter state mapping', () => {
         dev.last_radon_update_time = new Date(Date.now() - 2 * 3600000).toISOString().replace('Z', '');
         await ctx.updateDevice(dev);
         assert.strictEqual(states['IL24EQ000000.online'], false);
+        assert.strictEqual(states['IL24EQ000000.unreachable'], true);
     });
 });

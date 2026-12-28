@@ -177,6 +177,12 @@ class Ecosense extends utils.Adapter {
             type: 'boolean',
             role: 'indicator.reachable',
         });
+        // inverted value of "online" – this role is what the ioBroker type detector uses for the offline status
+        await this.writeState(`${devId}.unreachable`, !online, {
+            name: 'Device has not uploaded data recently',
+            type: 'boolean',
+            role: 'indicator.maintenance.unreach',
+        });
         await this.writeState(`${devId}.firmware`, device.fw_version ?? null, {
             name: 'Firmware version',
             type: 'string',

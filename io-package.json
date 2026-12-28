@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "ecosense",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "news": {
+      "0.1.3": {
+        "en": "new state \"unreachable\" (inverted value of \"online\") so that visualizations can detect the offline status of a device",
+        "de": "neuer Datenpunkt \"unreachable\" (invertierter Wert von \"online\"), damit Visualisierungen den Offline-Status eines Geräts erkennen",
+        "ru": "новое состояние \"unreachable\" (инвертированное значение \"online\"), чтобы визуализации могли определять, что устройство не в сети",
+        "pt": "novo estado \"unreachable\" (valor invertido de \"online\") para que as visualizações possam detetar o estado offline de um dispositivo",
+        "nl": "nieuwe state \"unreachable\" (omgekeerde waarde van \"online\") zodat visualisaties de offline-status van een apparaat kunnen herkennen",
+        "fr": "nouvel état \"unreachable\" (valeur inversée de \"online\") afin que les visualisations puissent détecter qu'un appareil est hors ligne",
+        "it": "nuovo stato \"unreachable\" (valore invertito di \"online\") affinché le visualizzazioni possano rilevare lo stato offline di un dispositivo",
+        "es": "nuevo estado \"unreachable\" (valor invertido de \"online\") para que las visualizaciones puedan detectar que un dispositivo está sin conexión",
+        "pl": "nowy stan \"unreachable\" (odwrócona wartość \"online\"), aby wizualizacje mogły wykryć, że urządzenie jest offline",
+        "uk": "новий стан \"unreachable\" (інвертоване значення \"online\"), щоб візуалізації могли визначати, що пристрій не в мережі",
+        "zh-cn": "新增状态 \"unreachable\"（\"online\" 的反值），以便可视化界面识别设备的离线状态"
+      },
       "0.1.2": {
         "en": "object IDs from serial numbers and cloud field names now only contain letters, digits, \"_\" and \"-\"",
         "de": "Objekt-IDs aus Seriennummern und Cloud-Feldnamen enthalten jetzt nur noch Buchstaben, Ziffern, \"_\" und \"-\"",
