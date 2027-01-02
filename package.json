@@ -50,7 +50,7 @@
   },
   "dependencies": {
     "@iobroker/adapter-core": "^3.4.3",
-    "amazon-cognito-identity-js": "^6.3.20"
+    "amazon-cognito-identity-js": "^10.1.0"
   },
   "devDependencies": {
     "@alcalzone/release-script": "^5.2.1",
